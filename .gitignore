@@ -1,0 +1,27 @@
+# General
+.DS_Store
+*.log
+*.pyc
+__pycache__/
+venv/
+.env
+.env.*
+
+# Node/Vue
+node_modules/
+dist/
+.vite/
+
+# Python
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+
+# Workspaces & data
+app_data/workspaces/
+app_data/cache/
+app_data/tmp/
+
+# Docker
+*.pid
